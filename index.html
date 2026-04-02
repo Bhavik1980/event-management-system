@@ -2,20 +2,22 @@
 <html lang="en">
 <head>
   <meta charset="UTF-8">
-  <title>Event Manager</title>
+  <title>Event Management System</title>
   <link rel="stylesheet" href="style.css">
 </head>
 <body>
 
-  <h1>Event Management System</h1>
+  <div class="container">
+    <h1>📅 Event Manager</h1>
 
-  <div class="form">
-    <input type="text" id="eventName" placeholder="Event Name">
-    <input type="date" id="eventDate">
-    <button onclick="addEvent()">Add Event</button>
+    <div class="form">
+      <input type="text" id="eventName" placeholder="Event Name">
+      <input type="date" id="eventDate">
+      <button onclick="addEvent()">Add Event</button>
+    </div>
+
+    <ul id="eventList"></ul>
   </div>
-
-  <ul id="eventList"></ul>
 
   <script src="script.js"></script>
 </body>
